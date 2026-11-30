@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="internal">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>404 · 边界之外</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%235b6cff'/%3E%3Cpath d='M22 16v32M22 34l16-18M30 39l10 9' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="aurora" aria-hidden="true">
+    <span class="blob blob-a"></span>
+    <span class="blob blob-b"></span>
+    <span class="blob blob-c"></span>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <main class="hero" style="min-height:100svh">
+    <div class="hero-inner" style="grid-template-columns:1fr;justify-items:center;text-align:center">
+      <div>
+        <p class="eyebrow"><span class="pulse-dot"></span>404 · Not Found</p>
+        <h1 class="hero-title" style="font-size:clamp(4rem,16vw,9rem)">404</h1>
+        <p class="hero-desc" style="margin:18px auto 0">这一页走到了边界之外，暂时还没有回来。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="/">回到首页
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="https://www.kazimi.top">www.kazimi.top</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    try {
+      var t = localStorage.getItem("kazimi-theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+      else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        document.documentElement.setAttribute("data-theme", "infernal");
+      }
+    } catch (e) {}
+  </script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="internal">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kazimi · 边界之外</title>
+  <meta name="description" content="Kazimi 的个人主页 —— 在边界之外，构建安静的角落。项目、文字与联系。" />
+  <meta name="theme-color" content="#eef2fb" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#06070c" media="(prefers-color-scheme: dark)" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kazimi · 边界之外" />
+  <meta property="og:description" content="在边界之外，构建安静的角落。" />
+  <meta property="og:url" content="https://www.kazimi.top/" />
+  <link rel="canonical" href="https://www.kazimi.top/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%235b6cff'/%3E%3Cstop offset='1' stop-color='%23a06bff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Cpath d='M22 16v32M22 34l16-18M30 39l10 9' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="aurora" aria-hidden="true">
+    <span class="blob blob-a"></span>
+    <span class="blob blob-b"></span>
+    <span class="blob blob-c"></span>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+  <header class="nav-wrap">
+    <nav class="nav glass" aria-label="主导航">
+      <a class="brand" href="#top">
+        <span class="brand-mark">K</span>
+        <span class="brand-text">Kazimi</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">关于</a>
+        <a href="#work">项目</a>
+        <a href="#writing">文字</a>
+        <a href="#contact">联系</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换主题" aria-pressed="false">
+          <span class="toggle-track">
+            <span class="toggle-thumb">
+              <svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
+              <svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+            </span>
+          </span>
+          <span class="theme-label" id="themeLabel">Internal</span>
+        </button>
+
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="打开菜单" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="pulse-dot"></span>边界之外 · 个人主页</p>
+          <h1 class="hero-title reveal" id="heroTitle" style="--d:.05s">KAZIMI</h1>
+          <p class="hero-role reveal" style="--d:.12s">
+            <span id="roleText">独立开发者</span><span class="sep">/</span><span>设计爱好者</span>
+          </p>
+          <p class="hero-desc reveal" style="--d:.18s" id="heroDesc">在边界之外，构建安静的角落。写代码，也写一些没地方放的东西。</p>
+
+          <div class="hero-actions reveal" style="--d:.24s">
+            <a class="btn btn-primary" href="#work">
+              查看项目
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#about">关于我</a>
+          </div>
+
+          <ul class="hero-meta reveal" style="--d:.3s">
+            <li><span>所在地</span><b>Earth</b></li>
+            <li><span>状态</span><b class="ok">开放合作</b></li>
+            <li><span>域名</span><b>kazimi.top</b></li>
+          </ul>
+        </div>
+
+        <aside class="hero-card glass reveal" style="--d:.16s">
+          <div class="card-sheen" aria-hidden="true"></div>
+          <div class="avatar-wrap">
+            <div class="avatar-ring" aria-hidden="true"></div>
+            <div class="avatar" id="avatar">K</div>
+            <span class="status-dot" title="在线"></span>
+          </div>
+          <h2>Kazimi</h2>
+          <p class="hero-card-role">Glass · Code · Quiet light</p>
+          <p class="hero-motto">“向内，或向深处。”</p>
+
+          <div class="hero-stats">
+            <div><b>02</b><span>开源基座</span></div>
+            <div><b>14+</b><span>灵感模块</span></div>
+            <div><b>∞</b><span>待写</span></div>
+          </div>
+
+          <div class="hero-socials" id="heroSocials"></div>
+        </aside>
+      </div>
+
+      <a class="scroll-hint" href="#about" aria-label="向下滚动">
+        <span class="mouse"><span></span></span>
+        向下
+      </a>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <span class="idx">01</span>
+        <h2>关于</h2>
+        <span class="section-en">About</span>
+      </div>
+      <div class="about-grid">
+        <div class="about-text glass reveal">
+          <p>你好，我是 <b>Kazimi</b>。这个站点由两个开源项目拼接而成：一方是 <b>Kazimi 博客</b>的玻璃拟态视觉，一方是 <b>Internal Beyond</b>「向内，或向深处」的叙事气质。</p>
+          <p>我把它做成一个不依赖后端、不需要构建的静态空间。这里会放项目、一些写下来的字，以及可以找到我的方式。内容都集中在 <code>assets/js/config.js</code>，随时可以替换。</p>
+          <p>如果你也喜欢安静的界面、克制的动效，和稍微慢一点的互联网，欢迎四处看看。</p>
+        </div>
+        <div class="about-side">
+          <div class="skills glass reveal">
+            <h3>在做的事</h3>
+            <div class="chips">
+              <span>前端开发</span><span>界面设计</span><span>Next.js</span>
+              <span>TypeScript</span><span>静态站点</span><span>动效</span>
+              <span>写作</span><span>像素艺术</span>
+            </div>
+          </div>
+          <div class="now glass reveal">
+            <span class="now-label">NOW</span>
+            <p>正在把个人站点从模板变成自己的形状。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="section-head reveal">
+        <span class="idx">02</span>
+        <h2>项目</h2>
+        <span class="section-en">Selected Work</span>
+      </div>
+      <div class="projects" id="projectGrid"></div>
+    </section>
+
+    <section class="section" id="writing">
+      <div class="section-head reveal">
+        <span class="idx">03</span>
+        <h2>文字</h2>
+        <span class="section-en">Writing</span>
+      </div>
+      <div class="posts glass reveal" id="postList"></div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-head reveal">
+        <span class="idx">04</span>
+        <h2>联系</h2>
+        <span class="section-en">Contact</span>
+      </div>
+      <div class="contact-card glass reveal">
+        <p class="contact-lead">有想法、合作，或者只是想打个招呼？</p>
+        <a class="contact-mail" href="mailto:hello@kazimi.top">hello@kazimi.top</a>
+        <div class="contact-links" id="contactLinks"></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© <span id="year">2026</span> Kazimi</span>
+      <span class="dot-sep">·</span>
+      <span>Built with glass &amp; quiet light</span>
+      <span class="dot-sep">·</span>
+      <a href="https://www.kazimi.top">www.kazimi.top</a>
+    </footer>
+  </main>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
