@@ -10,8 +10,8 @@ window.SITE = {
   role: "独立开发者",
   roleExtra: "设计爱好者",
   description: "在边界之外，构建安静的角落。写代码，也写一些没地方放的东西。",
-  email: "hello@kazimi.top",
-  domain: "www.kazimi.top",
+  email: "hello@kazimi.cn",
+  domain: "www.kazimi.cn",
   location: "Earth",
   status: "开放合作",
   avatar: "", // 例：assets/img/avatar.jpg，留空则显示字母 K
@@ -27,8 +27,8 @@ window.SITE = {
   /* —— 社交链接（图标可选：github / mail / link / twitter / telegram / rss）—— */
   socials: [
     { label: "GitHub", href: "https://github.com/Kazimi2", icon: "github" },
-    { label: "Email", href: "mailto:hello@kazimi.top", icon: "mail" },
-    { label: "本站", href: "https://www.kazimi.top", icon: "link" }
+    { label: "Email", href: "mailto:hello@kazimi.cn", icon: "mail" },
+    { label: "本站", href: "https://www.kazimi.cn", icon: "link" }
   ],
 
   /* —— 项目 —— */
@@ -78,7 +78,7 @@ window.SITE = {
   /* —— 联系区附加链接 —— */
   contactLinks: [
     { label: "GitHub", href: "https://github.com/Kazimi2", icon: "github" },
-    { label: "发邮件", href: "mailto:hello@kazimi.top", icon: "mail" },
+    { label: "发邮件", href: "mailto:hello@kazimi.cn", icon: "mail" },
     { label: "订阅更新", href: "#", icon: "rss" }
   ]
 };
