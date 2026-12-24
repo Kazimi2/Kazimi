@@ -23,7 +23,9 @@
     rss:
       '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1.6"/></svg>',
     arrow:
-      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>'
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>',
+    download:
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>'
   };
 
   function icon(name) {
@@ -112,26 +114,30 @@
       .join("");
   }
 
-  /* ---------- 项目 ---------- */
-  var grid = document.getElementById("projectGrid");
-  if (grid && SITE.projects) {
-    grid.innerHTML = SITE.projects
-      .map(function (p, i) {
-        var tags = (p.tags || [])
+  /* ---------- 网页作品 ---------- */
+  var grid = document.getElementById("workGrid");
+  if (grid && SITE.webWorks) {
+    grid.innerHTML = SITE.webWorks
+      .map(function (w, i) {
+        var tags = (w.tags || [])
           .map(function (t) { return "<span>" + t + "</span>"; })
           .join("");
         var num = String(i + 1).padStart(2, "0");
+        var code = w.code
+          ? '<p class="work-code"><b>' + w.code.label + "</b>" + w.code.value + "</p>"
+          : "";
         return (
-          '<article class="project glass reveal">' +
+          '<article class="project work-card glass reveal">' +
             '<div class="project-top">' +
               '<span class="project-num">' + num + "</span>" +
               '<div class="project-tags">' + tags + "</div>" +
             "</div>" +
-            "<h3>" + p.title + "</h3>" +
-            "<p>" + p.desc + "</p>" +
+            "<h3>" + w.title + "</h3>" +
+            "<p>" + w.desc + "</p>" +
+            code +
             '<div class="project-foot">' +
-              "<span>" + (p.stack || "") + "</span>" +
-              '<a class="project-link" href="' + p.href + '" target="_blank" rel="noopener noreferrer">查看 ' + ICONS.arrow + "</a>" +
+              "<span>" + (w.site || "") + "</span>" +
+              '<a class="project-link" href="' + w.href + '" target="_blank" rel="noopener noreferrer">打开网页 ' + ICONS.arrow + "</a>" +
             "</div>" +
           "</article>"
         );
@@ -139,17 +145,37 @@
       .join("");
   }
 
-  /* ---------- 文字 ---------- */
-  var postList = document.getElementById("postList");
-  if (postList && SITE.posts) {
-    postList.innerHTML = SITE.posts
-      .map(function (p) {
+  /* ---------- 应用 ---------- */
+  var appGrid = document.getElementById("appGrid");
+  if (appGrid && SITE.apps) {
+    appGrid.innerHTML = SITE.apps
+      .map(function (a, i) {
+        var num = String(i + 1).padStart(2, "0");
+        var metas = (a.meta || [])
+          .map(function (m) { return "<li><span>" + m.label + "</span><b>" + m.value + "</b></li>"; })
+          .join("");
+        var download = a.download
+          ? '<a class="btn btn-primary" href="' + a.download.href + '" download>' +
+              ICONS.download + a.download.label +
+            "</a>"
+          : "";
+        var trial = a.trial
+          ? '<a class="btn btn-ghost" href="' + a.trial.href + '" target="_blank" rel="noopener noreferrer">' +
+              a.trial.label +
+            "</a>"
+          : "";
         return (
-          '<a class="post" href="' + p.href + '">' +
-            "<time>" + p.date + "</time>" +
-            "<h3>" + p.title + "</h3>" +
-            '<span class="post-arrow">↗</span>' +
-          "</a>"
+          '<article class="app-card glass reveal">' +
+            '<div class="app-head">' +
+              '<span class="app-badge"><i></i>' + a.platform + "</span>" +
+              '<span class="project-num">' + num + "</span>" +
+            "</div>" +
+            "<h3>" + a.name + "</h3>" +
+            '<p class="app-desc">' + a.desc + "</p>" +
+            '<ul class="app-meta">' + metas + "</ul>" +
+            '<div class="app-actions">' + download + trial + "</div>" +
+            (a.hint ? '<p class="app-hint">' + a.hint + "</p>" : "") +
+          "</article>"
         );
       })
       .join("");
@@ -160,8 +186,10 @@
   if (contactLinks && SITE.contactLinks) {
     contactLinks.innerHTML = SITE.contactLinks
       .map(function (s) {
+        var external = s.href.charAt(0) !== "#";
         return (
-          '<a href="' + s.href + '" target="_blank" rel="noopener noreferrer">' +
+          '<a href="' + s.href + '"' +
+            (external ? ' target="_blank" rel="noopener noreferrer"' : "") + ">" +
             icon(s.icon) + "<span>" + s.label + "</span></a>"
         );
       })
