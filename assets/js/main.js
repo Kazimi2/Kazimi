@@ -159,11 +159,6 @@
               ICONS.download + a.download.label +
             "</a>"
           : "";
-        var trial = a.trial
-          ? '<a class="btn btn-ghost" href="' + a.trial.href + '" target="_blank" rel="noopener noreferrer">' +
-              a.trial.label +
-            "</a>"
-          : "";
         return (
           '<article class="app-card glass reveal">' +
             '<div class="app-head">' +
@@ -173,7 +168,7 @@
             "<h3>" + a.name + "</h3>" +
             '<p class="app-desc">' + a.desc + "</p>" +
             '<ul class="app-meta">' + metas + "</ul>" +
-            '<div class="app-actions">' + download + trial + "</div>" +
+            '<div class="app-actions">' + download + "</div>" +
             (a.hint ? '<p class="app-hint">' + a.hint + "</p>" : "") +
           "</article>"
         );

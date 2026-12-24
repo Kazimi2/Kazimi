@@ -72,9 +72,9 @@ window.SITE = {
       href: "https://lianxib.netlify.app/"
     },
     {
-      title: "包公抛砚 · 在线版",
-      desc: "用 Godot 和免费素材做的小游戏，艺术课的结课作业。网页端可以直接试玩，Windows 免安装版放在下面的「应用」里。",
-      tags: ["Godot", "小游戏", "Web 导出"],
+      title: "免费素材小游戏",
+      desc: "用 Godot 和免费素材搭的小游戏，导出成网页版，点开就能玩，不需要下载。",
+      tags: ["Godot", "免费素材", "网页版"],
       site: "kazimi2.github.io",
       href: "https://kazimi2.github.io/wangye/"
     },
@@ -99,13 +99,12 @@ window.SITE = {
   /* —— 模块二：应用 ——
      download：安装包地址。APK 随站点放在 assets/downloads/ 下；
      exe 有 208 MB，超过 GitHub 单文件 100 MB 限制，放在仓库 Release（v1.0.0）里走直链。
-     trial：可选的在线试玩 / 说明入口
      hint：下载入口下方的小字提示                                */
   apps: [
     {
       name: "包公抛砚",
       platform: "Windows",
-      desc: "用 Godot + 免费素材做的小游戏，艺术课程结课作业。pck 已内嵌进 exe，免安装，双击就能玩。",
+      desc: "用 Godot 做的小游戏，艺术课程结课作业。pck 已内嵌进 exe，免安装，双击就能玩。",
       tags: ["Godot", "单机小游戏", "免安装"],
       meta: [
         { label: "平台", value: "Windows 10 / 11" },
@@ -113,7 +112,6 @@ window.SITE = {
         { label: "大小", value: "208 MB" }
       ],
       download: { label: "下载 Windows 版", href: "https://github.com/Kazimi2/Kazimi/releases/download/v1.0.0/baogong-paoyan-windows.exe" },
-      trial: { label: "先在线试玩", href: "https://kazimi2.github.io/wangye/" },
       hint: "首次运行若被系统拦下，选择“更多信息 → 仍要运行”。"
     },
     {
