@@ -7,9 +7,7 @@ window.SITE = {
   /* —— 基本信息 —— */
   name: "Kazimi",
   title: "Kazimi · 网页作品与应用",
-  role: "独立开发者",
-  roleExtra: "设计爱好者",
-  description: "用 AI 做网页，也写电脑端和安卓端的小应用。这里放着能点开就看的作品，和能直接下载的安装包。",
+  description: "没想到真的有人会发现这个网页！这是某人用来记录自己AI作品的网页，欢迎浏览✧⁺⸜(●˙▾˙●)⸝⁺✧",
   email: "existence3@qq.com",
   domain: "www.kazimi.cn",
   location: "Earth",

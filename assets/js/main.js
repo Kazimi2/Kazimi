@@ -75,7 +75,6 @@
     var el = document.getElementById(id);
     if (el && text) el.textContent = text;
   }
-  setText("roleText", SITE.role);
   setText("heroDesc", SITE.description);
   if (SITE.title) document.title = SITE.title;
 
