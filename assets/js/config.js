@@ -10,7 +10,7 @@ window.SITE = {
   role: "独立开发者",
   roleExtra: "设计爱好者",
   description: "用 AI 做网页，也写电脑端和安卓端的小应用。这里放着能点开就看的作品，和能直接下载的安装包。",
-  email: "hello@kazimi.cn",
+  email: "existence3@qq.com",
   domain: "www.kazimi.cn",
   location: "Earth",
   status: "开放合作",
@@ -27,7 +27,7 @@ window.SITE = {
   /* —— 社交链接（图标可选：github / mail / link / twitter / telegram / rss）—— */
   socials: [
     { label: "GitHub", href: "https://github.com/Kazimi2", icon: "github" },
-    { label: "Email", href: "mailto:hello@kazimi.cn", icon: "mail" },
+    { label: "Email", href: "mailto:existence3@qq.com", icon: "mail" },
     { label: "本站", href: "https://www.kazimi.cn", icon: "link" }
   ],
 
@@ -132,7 +132,7 @@ window.SITE = {
   /* —— 联系区附加链接 —— */
   contactLinks: [
     { label: "GitHub", href: "https://github.com/Kazimi2", icon: "github" },
-    { label: "发邮件", href: "mailto:hello@kazimi.cn", icon: "mail" },
+    { label: "发邮件", href: "mailto:existence3@qq.com", icon: "mail" },
     { label: "下载应用", href: "#apps", icon: "link" }
   ]
 };
